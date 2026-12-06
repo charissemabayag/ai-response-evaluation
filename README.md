@@ -1,95 +1,84 @@
 # AI Response Evaluation & Quality Assessment
 
-### Independent AI Evaluation Project
-**Charisse Anne Mabayag | Philippines**
-
----
+**Author:** Charisse Anne Mabayag  
+**Project Type:** Independent, AI-assisted portfolio project  
+**Status:** Initial evaluation study completed
 
 ## Project Overview
 
-This independent project explores the systematic evaluation of AI-generated responses using structured quality assessment criteria.
+This project demonstrates practical AI response evaluation through structured assessments of factual accuracy, instruction adherence, reasoning, contextual understanding, source grounding, and linguistic quality.
 
-Drawing on my professional background in quality assurance, technical support, customer experience, and operations management, this project applies established quality assessment principles to artificial intelligence and large language models (LLMs).
+The project includes eight synthetic evaluation exercises, original human assessments, AI-assisted reviewer feedback, and documented learning outcomes.
 
-## Project Objectives
+## Core Competencies
 
-- Evaluate the accuracy and reliability of AI-generated responses.
-- Identify factual errors, hallucinations, and inconsistencies.
-- Assess instruction adherence and contextual relevance.
-- Evaluate language quality, clarity, and tone.
-- Identify reasoning errors and potential biases.
-- Provide actionable feedback and improved responses.
+- AI response evaluation and quality assessment
+- Factual accuracy and unsupported claim detection
+- Instruction adherence and error classification
+- Source-grounded content evaluation
+- Pairwise comparison and preference ranking
+- English–Tagalog linguistic evaluation
+- Error severity classification
+- Quality assurance and analytical documentation
 
 ## Evaluation Framework
 
-| Criterion | Description |
+Responses are assessed using seven quality dimensions:
+
+1. Factual Accuracy
+2. Relevance
+3. Instruction Adherence
+4. Reasoning
+5. Language Quality
+6. Safety and Bias
+7. Completeness
+
+The project uses a five-point scoring scale where applicable, alongside categorical judgments, error identification, and comparative evaluation.
+
+## Project Files
+
+| File | Description |
 |---|---|
-| Factual Accuracy | Correctness and reliability of information |
-| Relevance | Alignment with user intent |
-| Instruction Adherence | Compliance with explicit requirements |
-| Reasoning | Logical consistency and sound conclusions |
-| Language Quality | Grammar, clarity, tone, and readability |
-| Safety and Bias | Responsible, fair, and appropriate content |
-| Completeness | Coverage of essential information |
+| [Evaluation Rubric](evaluation-rubric.md) | Assessment criteria, scoring guidelines, and error classifications |
+| [Evaluation Dataset](evaluation-dataset.csv) | Eight evaluation exercises with human assessments and reviewer feedback |
+| [Case Studies](case-studies.md) | Detailed analysis of four representative evaluation cases |
+| [Findings and Recommendations](findings.md) | Observed error patterns, limitations, and quality improvement recommendations |
 
-## Scoring System
+## Evaluation Coverage
 
-Each applicable criterion is evaluated using a five-point scale.
-
-| Score | Rating |
+| ID | Evaluation Focus |
 |---|---|
-| 5 | Excellent |
-| 4 | Good |
-| 3 | Acceptable |
-| 2 | Needs Improvement |
-| 1 | Poor |
+| EVAL-001 | Factual accuracy |
+| EVAL-002 | Instruction adherence |
+| EVAL-003 | Contextual understanding |
+| EVAL-004 | Error detection |
+| EVAL-005 | Objective judgment |
+| EVAL-006 | Source grounding |
+| EVAL-007 | Comparative response evaluation |
+| EVAL-008 | English–Tagalog linguistic assessment |
 
-Criteria that do not apply are marked N/A.
+## Key Learning Outcomes
 
-## Evaluation Methodology
+- Distinguishing unsupported claims from verified information
+- Recognizing instruction violations and false positives
+- Evaluating responses against the intended audience
+- Preserving meaning and tone during linguistic assessment
+- Verifying measurable requirements before assigning judgments
+- Applying consistent error severity classifications
+- Recognizing the importance of human oversight in AI-assisted evaluation
 
-1. Review the original user prompt.
-2. Identify the user's intent and requirements.
-3. Examine the AI-generated response.
-4. Verify factual claims when necessary.
-5. Assign scores using the evaluation rubric.
-6. Document errors and provide justification.
-7. Recommend improvements or an alternative response.
+## Transparency and Limitations
 
-## Project Structure
+This is an independent learning and portfolio project developed with AI assistance. The evaluation prompts and candidate responses are synthetic practice materials.
 
-| File | Purpose | Status |
-|---|---|---|
-| README.md | Project overview | Available |
-| evaluation-rubric.md | Detailed scoring guidelines | Planned |
-| evaluation-dataset.csv | Structured evaluation samples | Planned |
-| case-studies.md | Detailed response analysis | Planned |
-| findings.md | Results and recommendations | Planned |
+Original human assessments are distinguished from AI-assisted reviewer feedback. Errors and subsequent corrections are retained to demonstrate learning, transparency, and continuous improvement.
 
-## Skills Demonstrated
+The findings are based on a small practice dataset and do not represent independently validated professional benchmarks or formal certification.
 
-- Analytical reasoning
-- Quality assurance
-- Critical thinking
-- Structured data evaluation
-- Error identification
-- Research and fact-checking
-- Written communication
-- AI response assessment
+## About the Author
 
-## Project Status
+Charisse Anne Mabayag is a professional with experience in customer service management, quality assurance, technical support, business operations, and professional communication, currently developing competencies in AI evaluation and data quality assessment.
 
-In development.
-
-This is an independent learning and portfolio project, not a commercial client engagement. Sample prompts and responses will be created for evaluation purposes, with assessments reviewed and documented by the evaluator. AI assistance will be disclosed where applicable.
-
-## About the Evaluator
-
-Charisse Anne Mabayag is a quality assurance and operations professional transitioning into AI evaluation, language quality assessment, and AI training.
-
-[Professional Portfolio](https://charissemabayag.netlify.app/) |
-[LinkedIn](https://www.linkedin.com/in/charisse-anne-m-2b1aab74/)
-
----
-
-*Improving artificial intelligence through human judgment, accuracy, and structured quality assessment.*
+- [Professional Portfolio](https://charissemabayag.netlify.app/)
+- [LinkedIn](https://www.linkedin.com/in/charisse-anne-m-2b1aab74/)
+- [GitHub Profile](https://github.com/charissemabayag)
